@@ -1,0 +1,7 @@
+match_key,event_key,date,match_type,personal_side,partner_alias,opponent_1_alias,opponent_2_alias,personal_sets,opponent_sets,result
+D001,E014,2026-09-25,D2-D2,away,Player 13,Player 14,Player 02,2,3,loss
+D002,E015,2026-10-02,D2-D2,home,Player 01,Player 08,Player 05,3,1,win
+D003,E016,2026-10-16,D2-D2,away,Player 13,Player 11,Player 20,3,1,win
+D004,E017,2026-10-23,D1-D1,away,Player 13,Player 18,Player 07,3,1,win
+D005,E018,2026-10-30,D2-D2,home,Player 21,Player 03,Player 17,3,0,win
+D006,E019,2026-11-06,D1-D1,home,Player 13,Player 10,Player 19,3,2,win
