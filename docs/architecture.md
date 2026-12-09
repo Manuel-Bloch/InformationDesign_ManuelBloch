@@ -78,6 +78,7 @@ independent storytelling sections and visualizations
 
 - Preserve the original source CSVs under `data/source/`, outside the public static directory. The frontend should load the curated, documented files from `static/data/processed/` rather than independently re-filtering or joining raw inputs.
 - Only curated processed files should be published as static assets. Do not copy raw source files into the static build.
-- Use base-path-aware URLs for CSV requests, links, and assets so the application works from a GitLab Pages project path as well as a root path.
+- `vite.config.ts` derives SvelteKit's base path from `CI_PAGES_URL` in GitLab Pages builds. Set `BASE_PATH` to override it; when neither variable is set, local development and root deployments use an empty base path.
+- Build CSV request URLs from SvelteKit's `$app/paths` `base` value, and use base-aware links and assets so the application works from a GitLab Pages project path as well as a root path.
 - Build the application with the SvelteKit static adapter. Configure the GitLab Pages artifact path to match the adapter output.
 - Do not add runtime server endpoints, backend services, databases, or deployment workflows unless explicitly requested.
