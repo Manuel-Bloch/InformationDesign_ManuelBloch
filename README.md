@@ -39,9 +39,11 @@ and limits behind the story.
 ## Project
 
 - SvelteKit, Svelte 5, TypeScript, Three.js, D3.js, GSAP and native CSS.
-- The hero imports shaders from the separate nested Git repository
-  `references/hero-visual/`; those files must be included when building from
-  another checkout. Its README contains the original attribution and license.
+- The hero uses adapted shaders stored with the application; see
+  [shader attribution](src/lib/assets/shaders/README.md) for credits and license.
+- GitHub Actions deploys the default `main` branch to GitHub Pages at
+  `https://manuel-bloch.github.io/twosidesofplay/` when Pages is configured
+  to use GitHub Actions.
 - GitLab Pages uses a manually triggered job on the default branch. The
   project-subpath build is supported; an actual deployment still needs review.
 - The original private exports remain under `data/raw/`, which Git ignores.

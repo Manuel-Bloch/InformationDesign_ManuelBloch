@@ -162,6 +162,9 @@ curated data without changing existing calculations.
 asset paths so a GitLab Pages project subpath works. The `.gitlab-ci.yml` Pages
 job builds and checks the static artifact, then publishes `build/` as `public/`.
 It must be started manually on the default branch after a privacy review.
+The GitHub Actions Pages workflow instead builds with `BASE_PATH=/twosidesofplay`
+and publishes `build/` after the same publication check. Configure GitHub Pages
+to use GitHub Actions; the workflow runs on pushes to `main` or manually.
 `npm run check:publication` checks configured Riot credentials, common private
 identifier fields, private paths, source maps and byte-identical raw files when
 raw inputs are present. It cannot identify every sensitive transformation:

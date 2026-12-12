@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import vertexShader from '../../../../references/hero-visual/src/shaders/vert/base.vert?raw';
-	import fragmentShader from '../../../../references/hero-visual/src/shaders/frag/output.frag?raw';
+	import vertexShader from '../../assets/shaders/base.vert?raw';
+	import fragmentShader from '../../assets/shaders/output.frag?raw';
 
 	// Shaders: Yuki Kojima / Codrops, Interactive Droplet-like Metaballs.
-	// License and credits: references/hero-visual/README.md.
+	// License and credits: src/lib/assets/shaders/README.md.
 	let container: HTMLDivElement;
 	let unavailable = $state(false);
 	let ready = $state(false);
