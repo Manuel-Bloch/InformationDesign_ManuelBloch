@@ -13,6 +13,7 @@
 		"preview": "vite preview",
 		"prepare": "svelte-kit sync || echo ''",
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check:publication": "node scripts/check_publication.mjs",
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
 	},
 	"devDependencies": {
@@ -20,12 +21,18 @@
 		"@sveltejs/kit": "^3.2.0",
 		"@sveltejs/vite-plugin-svelte": "^7.3.1",
 		"@types/d3": "^7.4.3",
+		"@types/three": "^0.176.0",
 		"svelte": "^5.57.3",
 		"svelte-check": "^4.7.8",
 		"typescript": "^6.0.3",
 		"vite": "^8.3.8"
 	},
 	"dependencies": {
-		"d3": "^7.9.2"
+		"@fontsource-variable/dm-sans": "^5.2.0",
+		"@fontsource-variable/space-grotesk": "^5.2.0",
+		"@fontsource/ibm-plex-mono": "^5.2.0",
+		"d3": "^7.9.2",
+		"gsap": "^3.13.0",
+		"three": "^0.176.0"
 	}
 }

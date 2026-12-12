@@ -1,0 +1,32 @@
+.motion-reveal {
+	animation: editorial-rise-in var(--duration-reveal) var(--ease-editorial) both;
+}
+
+@keyframes editorial-rise-in {
+	from {
+		opacity: 0;
+		transform: translateY(0.75rem);
+	}
+
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		scroll-behavior: auto !important;
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+	}
+
+	.motion-reveal {
+		animation: none;
+		opacity: 1;
+		transform: none;
+	}
+}

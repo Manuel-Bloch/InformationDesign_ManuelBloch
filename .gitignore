@@ -19,6 +19,9 @@ Thumbs.db
 !.env.example
 !.env.test
 
+# Downloaded Riot data
+/data/raw/
+
 # Vite
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*

@@ -1,0 +1,67 @@
+:root {
+	color-scheme: dark;
+
+	--color-paper: #ede9df;
+	--color-ink: #191816;
+	--color-orange: #f45632;
+	--color-lime: #c5ed70;
+	--color-lavender: #b6aced;
+
+	--color-background: var(--color-ink);
+	--color-surface: #272521;
+	--color-text: var(--color-paper);
+	--color-muted: #c4bfb4;
+	--color-lol: var(--color-orange);
+	--color-steam: var(--color-lime);
+	--color-positive: var(--color-lavender);
+	--color-negative: var(--color-orange);
+	--color-border: #655f57;
+
+	--font-family-sans:
+		'DM Sans Variable', ui-sans-serif, system-ui, sans-serif;
+	--font-family-display:
+		'Space Grotesk Variable', ui-sans-serif, system-ui, sans-serif;
+	--font-family-mono: 'IBM Plex Mono', ui-monospace, monospace;
+	--font-weight-regular: 400;
+	--font-weight-medium: 500;
+	--font-weight-semibold: 600;
+	--font-weight-bold: 700;
+	--font-weight-extrabold: 700;
+
+	--font-size-display: clamp(3.2rem, 2rem + 7vw, 9rem);
+	--font-size-section: clamp(2.35rem, 1.65rem + 3.5vw, 5.5rem);
+	--font-size-subheading: clamp(1.4rem, 1.1rem + 1.3vw, 2.4rem);
+	--font-size-stat: clamp(2.75rem, 1.8rem + 5.5vw, 7.5rem);
+	--font-size-body: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+	--font-size-label: clamp(0.875rem, 0.85rem + 0.12vw, 0.9375rem);
+
+	--line-height-tight: 1.08;
+	--line-height-heading: 1.08;
+	--line-height-body: 1.6;
+	--line-height-label: 1.4;
+
+	--space-1: 0.25rem;
+	--space-2: 0.5rem;
+	--space-3: 0.75rem;
+	--space-4: clamp(1rem, 0.9rem + 0.4vw, 1.25rem);
+	--space-6: clamp(1.5rem, 1.3rem + 0.8vw, 2rem);
+	--space-8: clamp(2rem, 1.7rem + 1.2vw, 2.75rem);
+	--space-12: clamp(3rem, 2.4rem + 2.4vw, 4.5rem);
+	--space-16: clamp(4rem, 3rem + 4vw, 6.5rem);
+	--space-24: clamp(6rem, 4.5rem + 6vw, 9.5rem);
+	--space-32: clamp(8rem, 6rem + 8vw, 13rem);
+	--space-chapter: clamp(5.5rem, 4rem + 8vw, 12rem);
+
+	--page-gutter: clamp(1.25rem, 0.75rem + 4vw, 5.5rem);
+	--layout-wide: 96rem;
+	--layout-narrow: 72rem;
+	--measure-copy: 65ch;
+
+	--border-width: 1px;
+	--radius-control: 0.25rem;
+
+	--duration-fast: 160ms;
+	--duration-standard: 240ms;
+	--duration-reveal: 480ms;
+	--ease-editorial: cubic-bezier(0.2, 0.7, 0.2, 1);
+}

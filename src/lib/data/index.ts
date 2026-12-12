@@ -1,19 +1,11 @@
-export { loadData } from './loader';
-export {
-	calculateAverageOpponentRating,
-	calculateSetPointDifference,
-	calculateTtrChange,
-	mean,
-	summarizeResults,
-	sum
-} from './statistics';
+import preparedData from './gaming.json';
+import type { GamingData } from './types';
+
+export const gamingData: GamingData = preparedData;
+
 export type {
-	DoublesMatchRecord,
-	EventRecord,
-	IndividualMatchRecord,
-	MatchLocation,
-	MatchResult,
-	ProcessedData,
-	SetRecord
+	GamingData,
+	MonthlySpending,
+	RiotMatch,
+	SteamProcessSession
 } from './types';
-export type { ResultSummary } from './statistics';

@@ -1,0 +1,14 @@
+pages:
+  image: node:24
+  stage: deploy
+  script:
+    - npm ci
+    - npm run build
+    - npm run check:publication
+    - mv build public
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
+      when: manual

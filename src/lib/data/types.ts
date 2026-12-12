@@ -1,59 +1,72 @@
-export type MatchResult = 'win' | 'loss';
-export type MatchLocation = 'home' | 'away';
-
-export interface EventRecord {
-	eventKey: string;
-	date: string;
-	eventType: string;
-	matchLocation: MatchLocation | null;
-	ttrBefore: number | null;
-	ttrAfter: number | null;
-	ttrDelta: number | null;
-	matchesReported: number | null;
-	matchesWon: number | null;
-	matchesLost: number | null;
-	detailedMatches: number | null;
+export interface RiotMatch {
+	dateLocal: string;
+	hourLocal: number;
+	mode: string;
+	queueId: number;
+	durationSeconds: number;
+	championId: number;
+	championName: string;
+	position: string | null;
+	won: boolean;
+	kills: number;
+	deaths: number;
+	assists: number;
+	goldEarned: number;
+	damageToChampions: number;
+	visionScore: number;
 }
 
-export interface IndividualMatchRecord {
-	matchKey: string;
-	eventKey: string;
+export interface SteamProcessSession {
 	date: string;
-	opponentAlias: string;
-	opponentTtr: number | null;
-	expectedResult: number | null;
-	personalSets: number | null;
-	opponentSets: number | null;
-	result: MatchResult | null;
+	hour: number;
+	appId: number;
+	gameName: string;
+	processDurationSeconds: number | null;
+	processCount: number;
+	status: string;
+	longProcess: boolean;
 }
 
-export interface DoublesMatchRecord {
-	matchKey: string;
-	eventKey: string;
-	date: string;
-	matchType: string;
-	personalSide: MatchLocation | null;
-	partnerAlias: string;
-	opponent1Alias: string;
-	opponent2Alias: string;
-	personalSets: number | null;
-	opponentSets: number | null;
-	result: MatchResult | null;
+export interface MonthlySpending {
+	month: string;
+	currency: string;
+	transactionType: string;
+	totalMinorUnits: number;
+	transactionCount: number;
 }
 
-export interface SetRecord {
-	matchKey: string;
-	eventKey: string;
-	date: string;
-	setNumber: number | null;
-	personalPoints: number | null;
-	opponentPoints: number | null;
-	result: MatchResult | null;
-}
-
-export interface ProcessedData {
-	events: EventRecord[];
-	individualMatches: IndividualMatchRecord[];
-	doublesMatches: DoublesMatchRecord[];
-	sets: SetRecord[];
+export interface GamingData {
+	schemaVersion: number;
+	observationPeriod: { start: string; end: string; timezone: string };
+	riot: {
+		matches: RiotMatch[];
+		coverage: {
+			firstMatchDateLocal: string;
+			lastMatchDateLocal: string;
+			matchCount: number;
+		};
+	};
+	steam: {
+		processSessions: SteamProcessSession[];
+		monthlySpending: MonthlySpending[];
+		coverage: {
+			firstSessionDate: string;
+			lastSessionDate: string;
+			sessionCount: number;
+			incompleteSessionCount: number;
+			longProcessCount: number;
+			longProcessThresholdSeconds: number;
+			sessionTimezone: string;
+			processDurationIsActivePlaytime: boolean;
+			purchaseCount: number;
+			firstPurchaseMonth: string | null;
+			lastPurchaseMonth: string | null;
+			purchaseGameAppIdsAvailable: boolean;
+		};
+	};
+	comparison: {
+		calendarDateBoundariesMatch: boolean;
+		timestampsShareKnownTimezone: boolean;
+		absoluteDurationComparable: boolean;
+	};
 }
